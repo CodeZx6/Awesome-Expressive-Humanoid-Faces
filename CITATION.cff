@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: If this curated list helps your research, please cite the survey in preferred-citation.
+type: dataset
+title: 'Awesome Expressive Humanoid Faces: curated papers on facial expression and behavior modeling for digital avatars and expressive humanoid robots'
+authors:
+- family-names: Zhang
+  given-names: Xu
+- family-names: Cao
+  given-names: Longbing
+repository-code: https://github.com/CodeZx6/Awesome-Expressive-Humanoid-Faces
+url: https://codezx6.github.io/topics/humanoid-facial-expression.html
+keywords:
+- expressive humanoid robots
+- facial expression modeling
+- digital avatars
+- 3DMM
+- blendshapes
+- expression retargeting
+- robot face
+- survey
+preferred-citation:
+  type: article
+  title: 'Facial Expression and Behavior Modeling from Digital Avatars to Expressive Humanoid Robots: A Review'
+  authors:
+  - family-names: Zhang
+    given-names: Xu
+  - family-names: Cao
+    given-names: Longbing
+  journal: ACM Computing Surveys
+  volume: 59
+  issue: 2
+  year: 2026
+  doi: 10.1145/3856804
+  url: https://doi.org/10.1145/3856804
